@@ -1,20 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/bashantatiwari-portfolio/BashantaTiwari.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Bashanta Tiwari</title>
+    <script>
+      // Apply a saved theme before first paint to avoid a flash.
+      try {
+        const t = localStorage.getItem('theme')
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t
+      } catch {}
+    </script>
     <meta
       name="description"
-      content="Portfolio of Bashanta Tiwari — Computer Science student passionate about AI, Web Development, and building impactful projects.
-"
+      content="Bashanta Tiwari, a computer science (AI) student learning to become an AI engineer."
     />
+    <meta property="og:title" content="Bashanta Tiwari" />
+    <meta
+      property="og:description"
+      content="Computer science (AI) student learning to become an AI engineer."
+    />
+    <meta property="og:type" content="website" />
 
-    <title>Bashanta Tiwari</title>
-    <script type="module" crossorigin src="/bashantatiwari-portfolio/assets/index-e_ym7b_M.js"></script>
-    <link rel="stylesheet" crossorigin href="/bashantatiwari-portfolio/assets/index-BlFKRbzM.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-BeJXVo5N.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D9JLY8qU.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
