@@ -78,7 +78,7 @@ const App = () => (
           </li>
         ))}
         <li>
-          <a href={profile.cv} download='Bashanta_Tiwari_CV.pdf' className='hover:text-fg'>
+          <a href={profile.cv} download='Bashanta_Tiwari_Resume.pdf' className='hover:text-fg'>
             Résumé ↓
           </a>
         </li>

@@ -9,7 +9,7 @@ export const profile = {
   intro:
     'I’m learning to become an AI engineer. I build small, practical things with Python and machine learning.',
   email: 'tiwaribashanta9@gmail.com',
-  cv: `${base}assets/CVofBashanta.pdf`,
+  cv: `${base}assets/Bashanta_Tiwari_Resume.pdf`,
   photo: `${base}assets/avatar.jpg`,
   links: [
     { label: 'GitHub', href: 'https://github.com/bashantatiwari' },
